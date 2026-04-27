@@ -1,0 +1,82 @@
+body>.contenedor{
+    height: 100px;
+    border: 1px black solid;
+}
+
+@media(max-width:1024px){
+    .contenedor{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+    }
+}
+@media(max-width:768px){
+    .contenedor{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+}
+.contenedor{
+    display: grid;
+    grid-template-areas: 
+    "enc enc enc enc"
+    "menu menu menu menu"
+    "vision  vision mision mision"
+    "val val val val"
+    "con con con con"
+    "img1 img2 img2 img3"
+    "img4 img5 img5 img6"
+    "pie pie pie pie";
+    grid-template-columns: 2fr 1fr 1fr 2fr;
+    max-width: 1024px;
+    margin: auto;
+    min-height: 100vh
+}
+header{
+    grid-area: enc;
+    background-color: orange;
+}
+nav{
+    grid-area: menu;
+    background-color: chartreuse;
+}
+.vision{
+    grid-area: vision;
+    background-color: greenyellow;
+}
+.mision{
+    grid-area: mision;
+    background-color: crimson;
+}
+.sv{
+    grid-area: val;
+    background-color: darksalmon;
+}
+.sc{
+    grid-area: con;
+}
+.s1{
+    grid-area: img1;
+    background-color: greenyellow;
+}
+.s2{
+    grid-area: img2;
+}
+.s3{
+    grid-area: img3;
+    background-color: greenyellow;
+}
+
+.s4{
+    grid-area: img4; 
+}
+.s5{
+    grid-area: img5;
+    background-color: greenyellow;
+}
+.s6{ grid-area: img6;}
+footer{
+    grid-area: pie;
+    background-color: darkorange;
+}
